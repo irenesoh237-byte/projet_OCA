@@ -18,3 +18,9 @@ Thumbs.db
 
 # Résultats temporaires
 *.tmp
+
+# Environnement virtuel WSL
+.venv-wsl/
+
+# Tests Python
+.pytest_cache/
